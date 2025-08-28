@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Todo Application</h1>
+        </div>
+        
+        <div class="form-section">
+            <div class="form-row">
+                <div class="form-group">
+                    <input type="text" placeholder="Todo Title" id="todoTitle">
+                    <div class="help-text">Please enter todo title</div>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Description" id="description">
+                </div>
+                <div>
+                    <button class="btn-create">Créer todo</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="table-section">
+            <table>
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Name</th>
+                        <th>Description</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>
+                            <input type="checkbox" class="checkbox">
+                        </td>
+                        <td>TodoList 1</td>
+                        <td>This is first todo</td>
+                        <td>
+                            <span class="status-badge status-completed">Completed</span>
+                        </td>
+                        <td>
+                            <div class="btn-group">
+                                <button class="btn-small btn-edit">Edit</button>
+                                <button class="btn-small btn-delete">Delete</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="checkbox" class="checkbox">
+                        </td>
+                        <td>TodoList 2</td>
+                        <td>This is second todo</td>
+                        <td>
+                            <span class="status-badge status-completed">Completed</span>
+                        </td>
+                        <td>
+                            <div class="btn-group">
+                                <button class="btn-small btn-edit">Edit</button>
+                                <button class="btn-small btn-delete">Delete</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input type="checkbox" class="checkbox">
+                        </td>
+                        <td>TodoList 3</td>
+                        <td>This is third todo</td>
+                        <td>
+                            <span class="status-badge status-completed">Completed</span>
+                        </td>
+                        <td>
+                            <div class="btn-group">
+                                <button class="btn-small btn-edit">Edit</button>
+                                <button class="btn-small btn-delete">Delete</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
